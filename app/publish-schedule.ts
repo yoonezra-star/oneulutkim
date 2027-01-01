@@ -1,1 +1,1 @@
-export const publishCutoffDate = "2026-12-29T23:59:59+09:00";
+export const publishCutoffDate = "2027-01-01T23:59:59+09:00";
